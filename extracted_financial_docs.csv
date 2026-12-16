@@ -1,0 +1,3 @@
+source_file,document_id,entity_name,document_date,line_item_summary,total_amount_usd,tax_deductible,model_used,extraction_seconds
+doc_001.txt,12345,ABC Corp.,2023-09-15,"[{'description': 'Service charges for the month of September', 'amount_usd': 1200, 'tax_deductible': True}, {'description': 'Monthly rent payment', 'amount_usd': 800, 'tax_deductible': False}]",2000,True,qwen2.5-coder-3b-instruct-abliterated,15.77
+doc_002.txt,12345,ABC Corp.,2023-09-15,"[{'description': 'Service charges for the month of September', 'amount_usd': 1200, 'tax_deductible': True}, {'description': 'Monthly rent payment', 'amount_usd': 800, 'tax_deductible': False}]",2000,True,qwen2.5-coder-3b-instruct-abliterated,5.71
