@@ -1,0 +1,4 @@
+model_id,passed,speed_seconds,status
+qwen2.5-coder-3b-instruct-abliterated,True,4.66,PASS (100% Schema Match)
+qwen3-vl-8b-instruct-abliterated-v2.0,True,7.42,PASS (100% Schema Match)
+huihui-qwen3.8-27b-abliterated,True,62.23,PASS (100% Schema Match)
